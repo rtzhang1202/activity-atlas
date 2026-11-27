@@ -1,0 +1,56 @@
+// Minimal realistic fixture mirroring ganlinte/GKD-subscription dist/ganlin_gkd.json5
+{
+  id: 999,
+  name: 'GKD Sample Subscription',
+  version: 42,
+  apps: [
+    {
+      id: 'com.tencent.mm',
+      name: '微信',
+      groups: [
+        {
+          key: 1,
+          name: '开屏广告',
+          desc: '跳过微信启动页广告（默认应被转换器过滤）',
+          activityIds: 'com.tencent.mm.app.WeChatSplashActivity',
+          rules: [
+            {
+              matches: '[text*="跳过"]',
+            },
+          ],
+        },
+        {
+          key: 2,
+          name: '功能类-电脑端自动登录',
+          desc: '微信桌面端扫码登录确认页面',
+          activityIds: [
+            'com.tencent.mm.plugin.webwx.ui.ExtDeviceWXLoginUI',
+          ],
+          rules: [
+            {
+              matches: '[text="登录"]',
+              snapshotUrls: 'https://i.gkd.li/i/sample-wx-login',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'tv.danmaku.bili',
+      name: '哔哩哔哩',
+      groups: [
+        {
+          key: 1,
+          name: '功能类-视频详情页自动点赞',
+          desc: 'B站视频播放详情页',
+          rules: [
+            {
+              activityIds: 'tv.danmaku.bili.ui.video.VideoDetailsActivity',
+              snapshotUrls: ['https://i.gkd.li/i/sample-bili-video'],
+            },
+          ],
+        },
+      ],
+    },
+  ],
+}

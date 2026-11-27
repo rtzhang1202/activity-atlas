@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "format": "keypilot.labels.v1",
+    "title": "ActivityAtlas × KeyPilot 社区活动命名种子名单",
+    "format_note": "兼容 KeyPilot 扁平 map：键 = 组件键 <package>/<ClassName>（支持 pkg/.ClassName 简写）；值 = {label, source, updatedAt}。以下划线 '_' 开头的键为元数据，加载时忽略。",
+    "seed_sources": [
+      "KeyPilot/app/src/main/assets/community_labels.json",
+      "KeyPilot/verify_activity/exported_labels.json"
+    ],
+    "count": 4
+  },
+  "com.tencent.mm/.plugin.scanner.ui.BaseScanUI": {
+    "label": "扫一扫",
+    "source": "community",
+    "updatedAt": 0
+  },
+  "com.eg.android.AlipayGphone/.app.ScanActivity": {
+    "label": "支付宝扫一扫",
+    "source": "community",
+    "updatedAt": 0
+  },
+  "com.eg.android.AlipayGphone/.AlipayLogin": {
+    "label": "支付宝首页",
+    "source": "community",
+    "updatedAt": 0
+  },
+  "com.nothing.camera/.MainActivity": {
+    "label": "Nothing 相机",
+    "source": "community",
+    "updatedAt": 0
+  }
+}

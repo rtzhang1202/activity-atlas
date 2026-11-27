@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "packages": {
+    "com.android.settings": {
+      "app_names": ["系统设置", "设置", "Settings"],
+      "category": "system.settings",
+      "region": "GLOBAL"
+    },
+    "com.autonavi.minimap": {
+      "app_names": ["高德地图", "高德", "Amap"],
+      "category": "navigation",
+      "region": "CN"
+    },
+    "com.eg.android.AlipayGphone": {
+      "app_names": ["支付宝", "Alipay"],
+      "category": "finance.payment",
+      "region": "CN"
+    },
+    "com.nothing.camera": {
+      "app_names": ["Nothing 相机", "相机", "Nothing Camera"],
+      "category": "media.camera",
+      "region": "GLOBAL"
+    },
+    "com.tencent.mm": {
+      "app_names": ["微信", "WeChat"],
+      "category": "social.messaging",
+      "region": "CN"
+    }
+  }
+}
