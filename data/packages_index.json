@@ -1,29 +1,1631 @@
 {
   "schema_version": "1.0",
+  "_meta": {
+    "updatedAt": "2026-11-28T00:00:00Z",
+    "sources": [
+      "local:ActivityAtlas-seed",
+      "https://github.com/zai-org/Open-AutoGLM (Apache-2.0, APP_PACKAGES 168 mappings)",
+      "Aggregated app_names from imported data/packages/*.jsonl shards"
+    ],
+    "total_indexed_packages": 221
+  },
   "packages": {
+    "android.system": {
+      "app_names": [
+        "Android 系统",
+        "系统工具",
+        "Android System",
+        "Image",
+        "Media",
+        "系统",
+        "OpenIntents",
+        "Contacts"
+      ],
+      "category": "system.intent",
+      "region": "GLOBAL"
+    },
+    "bin.mt.plus.canary": {
+      "app_names": [
+        "MT管理器Pro"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "cmccwm.mobilemusic": {
+      "app_names": [
+        "咪咕音乐"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "cn.com.langeasy.LangEasyLexis": {
+      "app_names": [
+        "不背单词"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "cn.com.spdb.mobilebank.per": {
+      "app_names": [
+        "浦发银行"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "cn.emagsoftware.gamehall": {
+      "app_names": [
+        "咪咕快游"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "cn.soulapp.android": {
+      "app_names": [
+        "Soul"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "cn.timesneighborhood.app.c": {
+      "app_names": [
+        "邻里邦"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "cn.wps.moffice_eng": {
+      "app_names": [
+        "WPS Office"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "code.name.monkey.retromusic": {
+      "app_names": [
+        "RetroMusic"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.MobileTicket": {
+      "app_names": [
+        "铁路12306",
+        "12306"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.Project100Pi.themusicplayer": {
+      "app_names": [
+        "PiMusicPlayer"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.Qunar": {
+      "app_names": [
+        "去哪儿",
+        "去哪儿旅行"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.Slack": {
+      "app_names": [
+        "Slack"
+      ],
+      "category": "deeplink.candidate",
+      "region": "GLOBAL"
+    },
+    "com.alibaba.android.rimet": {
+      "app_names": [
+        "钉钉"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
+    "com.alicloud.databox": {
+      "app_names": [
+        "阿里云盘"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.android.browser": {
+      "app_names": [
+        "小米浏览器"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.android.calculator2": {
+      "app_names": [
+        "计算器"
+      ],
+      "category": "deeplink.candidate",
+      "region": "GLOBAL"
+    },
+    "com.android.camera2": {
+      "app_names": [
+        "相机"
+      ],
+      "category": "deeplink.candidate",
+      "region": "GLOBAL"
+    },
+    "com.android.chrome": {
+      "app_names": [
+        "Chrome",
+        "Google Chrome",
+        "浏览器"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.android.contacts": {
+      "app_names": [
+        "Contacts",
+        "联系人"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.android.deskclock": {
+      "app_names": [
+        "Clock",
+        "时钟"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.android.dialer": {
+      "app_names": [
+        "拨号"
+      ],
+      "category": "deeplink.candidate",
+      "region": "GLOBAL"
+    },
+    "com.android.documentsui": {
+      "app_names": [
+        "文件管理器",
+        "文件"
+      ],
+      "category": "deeplink.candidate",
+      "region": "GLOBAL"
+    },
+    "com.android.fileexplorer": {
+      "app_names": [
+        "Files",
+        "File Manager"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.android.gallery3d": {
+      "app_names": [
+        "图库"
+      ],
+      "category": "deeplink.candidate",
+      "region": "GLOBAL"
+    },
+    "com.android.launcher": {
+      "app_names": [
+        "系统桌面"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.android.mms": {
+      "app_names": [
+        "短信"
+      ],
+      "category": "deeplink.candidate",
+      "region": "GLOBAL"
+    },
+    "com.android.packageinstaller": {
+      "app_names": [
+        "软件包安装程序",
+        "vivo 软件包安装程序"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.android.providers.downloads": {
+      "app_names": [
+        "下载管理器"
+      ],
+      "category": "deeplink.candidate",
+      "region": "GLOBAL"
+    },
     "com.android.settings": {
-      "app_names": ["系统设置", "设置", "Settings"],
+      "app_names": [
+        "系统设置",
+        "设置",
+        "Settings",
+        "AndroidSystemSettings",
+        "Android System Settings",
+        "Android  System Settings",
+        "Android-System-Settings",
+        "Android"
+      ],
       "category": "system.settings",
       "region": "GLOBAL"
     },
+    "com.android.soundrecorder": {
+      "app_names": [
+        "AudioRecorder",
+        "录音机"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.android.vending": {
+      "app_names": [
+        "GooglePlayStore",
+        "Google Play Store",
+        "Google-Play-Store"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.anjuke.android.app": {
+      "app_names": [
+        "安居客"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.apkpure.aegon": {
+      "app_names": [
+        "APKPure"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
     "com.autonavi.minimap": {
-      "app_names": ["高德地图", "高德", "Amap"],
+      "app_names": [
+        "高德地图",
+        "高德",
+        "Amap"
+      ],
       "category": "navigation",
       "region": "CN"
     },
+    "com.baidu.BaiduMap": {
+      "app_names": [
+        "百度地图",
+        "百度"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.baidu.tieba": {
+      "app_names": [
+        "百度贴吧"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.baidu.youavideo": {
+      "app_names": [
+        "一刻相册"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.bbk.appstore": {
+      "app_names": [
+        "vivo 应用商店"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
+    "com.bilibili.app.in": {
+      "app_names": [
+        "bilibili"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.bilibili.studio": {
+      "app_names": [
+        "必剪"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.booking": {
+      "app_names": [
+        "Booking.com",
+        "Booking"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.buyanchuantong.buyanshufa": {
+      "app_names": [
+        "不厌书法"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.byyoung.setting": {
+      "app_names": [
+        "爱玩机工具箱"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.cainiao.wireless": {
+      "app_names": [
+        "菜鸟"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.chaoxing.mobile": {
+      "app_names": [
+        "学习通"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.cheersedu.app": {
+      "app_names": [
+        "湛庐阅读"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.coolapk.market": {
+      "app_names": [
+        "酷安"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
+    "com.copymanga.app": {
+      "app_names": [
+        "拷貝漫畫"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.crirp.zhipu": {
+      "app_names": [
+        "智谱"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.ct.client": {
+      "app_names": [
+        "中国电信"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.dataoke.union": {
+      "app_names": [
+        "大淘客联盟"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.ddsy.songyao": {
+      "app_names": [
+        "叮当快药"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.dianping.v1": {
+      "app_names": [
+        "大众点评"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.douban.frodo": {
+      "app_names": [
+        "豆瓣"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.dragon.read": {
+      "app_names": [
+        "番茄小说",
+        "番茄免费小说"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.duolingo": {
+      "app_names": [
+        "Duolingo"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.eastmoney.android.fund": {
+      "app_names": [
+        "天天基金"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
     "com.eg.android.AlipayGphone": {
-      "app_names": ["支付宝", "Alipay"],
+      "app_names": [
+        "支付宝",
+        "Alipay"
+      ],
       "category": "finance.payment",
       "region": "CN"
     },
+    "com.einnovation.temu": {
+      "app_names": [
+        "temu"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.evernote": {
+      "app_names": [
+        "Evernote"
+      ],
+      "category": "autoshare.intent",
+      "region": "GLOBAL"
+    },
+    "com.example.raylink_flutter": {
+      "app_names": [
+        "RayLink"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.expedia.bookings": {
+      "app_names": [
+        "Expedia"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.fengeek.f002": {
+      "app_names": [
+        "fiil+"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.flauschcode.broccoli": {
+      "app_names": [
+        "Broccoli"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.gkid.crazyrope": {
+      "app_names": [
+        "天天跳绳"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.google.android.apps.books": {
+      "app_names": [
+        "Google Play Books",
+        "Google-Play-Books",
+        "GooglePlayBooks"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.google.android.apps.docs": {
+      "app_names": [
+        "Google Drive",
+        "Google-Drive",
+        "GoogleDrive"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.google.android.apps.docs.editors.docs": {
+      "app_names": [
+        "GoogleDocs",
+        "Google Docs"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.google.android.apps.docs.editors.slides": {
+      "app_names": [
+        "GoogleSlides",
+        "Google Slides",
+        "Google-Slides"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.google.android.apps.dynamite": {
+      "app_names": [
+        "GoogleChat",
+        "Google Chat",
+        "Google-Chat"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.google.android.apps.fitness": {
+      "app_names": [
+        "GoogleFit"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.google.android.apps.googlevoice": {
+      "app_names": [
+        "Voice"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.google.android.apps.maps": {
+      "app_names": [
+        "GoogleMaps",
+        "Google Maps",
+        "地图"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.google.android.apps.nbu.files": {
+      "app_names": [
+        "GoogleFiles",
+        "FilesbyGoogle"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.google.android.apps.plus": {
+      "app_names": [
+        "Google+"
+      ],
+      "category": "autoshare.intent",
+      "region": "GLOBAL"
+    },
+    "com.google.android.apps.tasks": {
+      "app_names": [
+        "GoogleTasks",
+        "Google Tasks",
+        "Google-Tasks"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.google.android.calendar": {
+      "app_names": [
+        "GoogleCalendar",
+        "Google-Calendar",
+        "Google Calendar",
+        "日历"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.google.android.contacts": {
+      "app_names": [
+        "GoogleContacts",
+        "Google-Contacts",
+        "Google Contacts"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.google.android.deskclock": {
+      "app_names": [
+        "GoogleClock",
+        "Google Clock",
+        "Google-Clock"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.google.android.documentsui": {
+      "app_names": [
+        "Android 系统文件选择器"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.google.android.gm": {
+      "app_names": [
+        "gmail",
+        "GoogleMail",
+        "Google Mail"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.google.android.gms": {
+      "app_names": [
+        "Google Play 服务"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.google.android.googlequicksearchbox": {
+      "app_names": [
+        "Google Now",
+        "Google"
+      ],
+      "category": "autoshare.intent",
+      "region": "GLOBAL"
+    },
+    "com.google.android.keep": {
+      "app_names": [
+        "GoogleKeep",
+        "Google Keep"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.google.android.packageinstaller": {
+      "app_names": [
+        "软件包安装程序"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.gotokeep.keep": {
+      "app_names": [
+        "keep"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.hexin.plat.android": {
+      "app_names": [
+        "同花顺"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.heytap.market": {
+      "app_names": [
+        "OPPO 应用商店"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
+    "com.heytap.reader": {
+      "app_names": [
+        "阅读"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.hihonor.appmarket": {
+      "app_names": [
+        "荣耀应用商店",
+        "荣耀应用市场"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
+    "com.hihonor.magichome": {
+      "app_names": [
+        "荣耀智慧空间"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.hnnx.pmbank": {
+      "app_names": [
+        "河南农信"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.huabenapp": {
+      "app_names": [
+        "话本小说"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.huawei.appmarket": {
+      "app_names": [
+        "华为应用市场",
+        "HarmonyOS 应用市场"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
+    "com.hunantv.imgo.activity": {
+      "app_names": [
+        "芒果TV"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.hupu.shihuo": {
+      "app_names": [
+        "识货"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.icbc": {
+      "app_names": [
+        "中国工商银行"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.imdb.mobile": {
+      "app_names": [
+        "IMDB"
+      ],
+      "category": "autoshare.intent",
+      "region": "GLOBAL"
+    },
+    "com.instagram.android": {
+      "app_names": [
+        "Instagram"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.jd.jrapp": {
+      "app_names": [
+        "京东金融"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.jianshu.haruki": {
+      "app_names": [
+        "简书"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
+    "com.jiaohua_browser": {
+      "app_names": [
+        "JMComic2"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.jingcai.apps.qualitydev": {
+      "app_names": [
+        "到梦空间"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.jingdong.app.mall": {
+      "app_names": [
+        "京东",
+        "京东秒送"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.jiongji.andriod.card": {
+      "app_names": [
+        "百词斩"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.kmxs.reader": {
+      "app_names": [
+        "七猫免费小说"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.ksf.yyx": {
+      "app_names": [
+        "OMOFUN"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.kuaishou.nebula": {
+      "app_names": [
+        "快手"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
+    "com.kuangxiangciweimao.novel": {
+      "app_names": [
+        "刺猬猫阅读"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.larus.nova": {
+      "app_names": [
+        "豆包"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.lemon.lv": {
+      "app_names": [
+        "剪映"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.lenovo.club.app": {
+      "app_names": [
+        "联想"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.lianjia.beike": {
+      "app_names": [
+        "贝壳找房"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.lingan.seeyou": {
+      "app_names": [
+        "美柚"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.lucky.luckyclient": {
+      "app_names": [
+        "瑞幸咖啡"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.luna.music": {
+      "app_names": [
+        "汽水音乐"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.magicalstory.AppStore": {
+      "app_names": [
+        "奇妙应用"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.mcdonalds.app": {
+      "app_names": [
+        "McDonald"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.meizu.mstore": {
+      "app_names": [
+        "魅族应用商店"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
+    "com.mi.health": {
+      "app_names": [
+        "小米运动健康"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.miHoYo.cloudgames.hkrpg": {
+      "app_names": [
+        "云·星穹铁道"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.miHoYo.cloudgames.ys": {
+      "app_names": [
+        "云·原神"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.miHoYo.hkrpg": {
+      "app_names": [
+        "星穹铁道",
+        "崩坏：星穹铁道"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.miaoying.appmy.cs": {
+      "app_names": [
+        "新小财神影视"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.microsoft.emmx": {
+      "app_names": [
+        "Edge"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.mihoyo.hyperion": {
+      "app_names": [
+        "米游社"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.miui.cloudservice": {
+      "app_names": [
+        "小米云服务"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.miui.packageinstaller": {
+      "app_names": [
+        "应用包管理组件"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.miui.securitycenter": {
+      "app_names": [
+        "小米手机管家"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.netease.cloudmusic": {
+      "app_names": [
+        "网易云音乐"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.netease.mkey": {
+      "app_names": [
+        "网易将军令"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.netease.newsreader.activity": {
+      "app_names": [
+        "网易新闻"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.netflix.mediaclient": {
+      "app_names": [
+        "Netflix"
+      ],
+      "category": "autoshare.intent",
+      "region": "GLOBAL"
+    },
+    "com.newcapec.mobile.ncp": {
+      "app_names": [
+        "完美校园"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
     "com.nothing.camera": {
-      "app_names": ["Nothing 相机", "相机", "Nothing Camera"],
+      "app_names": [
+        "Nothing 相机",
+        "相机",
+        "Nothing Camera"
+      ],
       "category": "media.camera",
       "region": "GLOBAL"
     },
+    "com.nowcasting.activity": {
+      "app_names": [
+        "彩云天气"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.oplus.appdetail": {
+      "app_names": [
+        "应用安装器"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.oppo.store": {
+      "app_names": [
+        "OPPO商城"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.paokeji.yiqu": {
+      "app_names": [
+        "喵趣漫画"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.papegames.lysk.cn": {
+      "app_names": [
+        "恋与深空"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.phoenix.read": {
+      "app_names": [
+        "红果短剧"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.picacomic.fregata": {
+      "app_names": [
+        "PicACG"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.qidian.QDReader": {
+      "app_names": [
+        "起点读书"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.qiekj.user": {
+      "app_names": [
+        "胖乖生活"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.qiyi.video": {
+      "app_names": [
+        "爱奇艺"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.quora.android": {
+      "app_names": [
+        "Quora"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.rammigsoftware.bluecoins": {
+      "app_names": [
+        "Bluecoins"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.rcreations.WebCamViewerPaid": {
+      "app_names": [
+        "IP Cam Viewer Pro"
+      ],
+      "category": "autoshare.intent",
+      "region": "GLOBAL"
+    },
+    "com.rcreations.ipcamviewer": {
+      "app_names": [
+        "IP Cam Viewer Lite"
+      ],
+      "category": "autoshare.intent",
+      "region": "GLOBAL"
+    },
+    "com.realmecomm.app": {
+      "app_names": [
+        "realme社区"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.reddit.frontpage": {
+      "app_names": [
+        "Reddit"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.sankuai.meituan": {
+      "app_names": [
+        "美团"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.scientificcalculatorplus.simplecalculator.basiccalculator.mathcalc": {
+      "app_names": [
+        "SimpleCalendarPro"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.sdu.didi.psnger": {
+      "app_names": [
+        "滴滴出行",
+        "滴滴打车"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.sec.android.app.samsungapps": {
+      "app_names": [
+        "三星应用商店",
+        "应用商店"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
+    "com.sfexpress.sfim": {
+      "app_names": [
+        "丰声"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.sgcc.wsgw.cn": {
+      "app_names": [
+        "网上国网"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.shizhuang.duapp": {
+      "app_names": [
+        "得物"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.simplemobiletools.smsmessenger": {
+      "app_names": [
+        "SimpleSMSMessenger"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.sina.weibo": {
+      "app_names": [
+        "微博"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.sina.weibocare": {
+      "app_names": [
+        "WeiboBig"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.smile.gifmaker": {
+      "app_names": [
+        "快手"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.snda.wifilocating": {
+      "app_names": [
+        "WiFi万能钥匙"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.sohu.sohuvideo": {
+      "app_names": [
+        "搜狐视频"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.ss.android.article.lite": {
+      "app_names": [
+        "头条搜索极速版"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.ss.android.article.news": {
+      "app_names": [
+        "今日头条"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.ss.android.lark": {
+      "app_names": [
+        "飞书"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.ss.android.ugc.aweme": {
+      "app_names": [
+        "抖音"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.steampy.app": {
+      "app_names": [
+        "SteamPY"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.taobao.taobao": {
+      "app_names": [
+        "淘宝",
+        "淘宝闪购"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.tencent.android.qqdownloader": {
+      "app_names": [
+        "应用宝"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
+    "com.tencent.androidqqmail": {
+      "app_names": [
+        "QQ邮箱"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.tencent.map": {
+      "app_names": [
+        "腾讯地图"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
     "com.tencent.mm": {
-      "app_names": ["微信", "WeChat"],
+      "app_names": [
+        "微信",
+        "WeChat"
+      ],
       "category": "social.messaging",
+      "region": "CN"
+    },
+    "com.tencent.mobileqq": {
+      "app_names": [
+        "QQ"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.tencent.news": {
+      "app_names": [
+        "腾讯新闻"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.tencent.qqlive": {
+      "app_names": [
+        "腾讯视频"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.tencent.qqmusic": {
+      "app_names": [
+        "QQ音乐",
+        "QQ 音乐"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.tencent.tim": {
+      "app_names": [
+        "TIM"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.tencent.wework": {
+      "app_names": [
+        "企业微信"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
+    "com.tmall.wireless": {
+      "app_names": [
+        "手机天猫"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.tmri.app.main": {
+      "app_names": [
+        "交管12123"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.twitter.android": {
+      "app_names": [
+        "Twitter",
+        "X",
+        "X(Twitter)"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.umetrip.android.msky.app": {
+      "app_names": [
+        "航旅纵横"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.unionpay": {
+      "app_names": [
+        "云闪付"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.viva.note": {
+      "app_names": [
+        "囧次元"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.vivo.browser": {
+      "app_names": [
+        "vivo浏览器"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.wan.tools": {
+      "app_names": [
+        "下载工具箱"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.whatsapp": {
+      "app_names": [
+        "Whatsapp"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "com.wisedu.cpdaily": {
+      "app_names": [
+        "今日校园"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.wwwscn.yuexingbao": {
+      "app_names": [
+        "悦通行"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.x2era.xcloud.app": {
+      "app_names": [
+        "Fa米家"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.xiachufang": {
+      "app_names": [
+        "下厨房"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.xiaomi.market": {
+      "app_names": [
+        "小米应用商店"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.xiaomi.smarthome": {
+      "app_names": [
+        "米家"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
+    "com.ximalaya.ting.android": {
+      "app_names": [
+        "喜马拉雅"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.xingin.xhs": {
+      "app_names": [
+        "小红书"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.xtc.watch": {
+      "app_names": [
+        "小天才"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.xunmeng.pinduoduo": {
+      "app_names": [
+        "拼多多"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.yek.android.kfc.activitys": {
+      "app_names": [
+        "肯德基"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.yipiao": {
+      "app_names": [
+        "智行火车票"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.ylmf.androidclient": {
+      "app_names": [
+        "115"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "com.youdao.dict": {
+      "app_names": [
+        "网易有道词典"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.youku.phone": {
+      "app_names": [
+        "优酷视频"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.yuque.mobile.android.app": {
+      "app_names": [
+        "语雀"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.zhaopin.social": {
+      "app_names": [
+        "智联招聘"
+      ],
+      "category": "gkd.candidate",
+      "region": "CN"
+    },
+    "com.zhihu.android": {
+      "app_names": [
+        "知乎"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "com.zhiliaoapp.musically": {
+      "app_names": [
+        "Tiktok"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "ctrip.android.view": {
+      "app_names": [
+        "携程"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "im.juejin.android": {
+      "app_names": [
+        "稀土掘金"
+      ],
+      "category": "deeplink.candidate",
+      "region": "CN"
+    },
+    "info.muge.appshare": {
+      "app_names": [
+        "AppShare"
+      ],
+      "category": "gkd.candidate",
+      "region": "GLOBAL"
+    },
+    "md.obsidian": {
+      "app_names": [
+        "Obsidian"
+      ],
+      "category": "deeplink.candidate",
+      "region": "GLOBAL"
+    },
+    "me.ele": {
+      "app_names": [
+        "饿了么"
+      ],
+      "category": "uncategorized",
+      "region": "CN"
+    },
+    "net.cozic.joplin": {
+      "app_names": [
+        "Joplin"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "net.osmand": {
+      "app_names": [
+        "Osmand"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "org.telegram.messenger": {
+      "app_names": [
+        "Telegram"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "org.videolan.vlc": {
+      "app_names": [
+        "VLC"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "tv.danmaku.bili": {
+      "app_names": [
+        "bilibili",
+        "哔哩哔哩"
+      ],
+      "category": "uncategorized",
+      "region": "GLOBAL"
+    },
+    "tw.com.gamer.android.animad": {
+      "app_names": [
+        "動畫瘋"
+      ],
+      "category": "gkd.candidate",
       "region": "CN"
     }
   }

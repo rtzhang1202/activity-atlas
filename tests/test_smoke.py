@@ -232,7 +232,44 @@ def test_converters_end_to_end() -> None:
         url_manifest = atlas_build.build_sqlite(packages_dir=url_out, output_sqlite=url_db)
         assert url_manifest["entry_count"] == 3
 
-    print("[PASS] 7. Converters (gkd_to_jsonl & url_scheme_to_jsonl) + downstream build verified")
+        # Verify AutoShare converter
+        as_out = tmp_path / "autoshare"
+        as_summary = json.loads(
+            run_cli(
+                [
+                    str(REPO_ROOT / "tools" / "converters" / "autoshare_to_jsonl.py"),
+                    "--input-dir",
+                    str(REPO_ROOT / "tools" / "converters" / "samples" / "autoshare_sample"),
+                    "--output-dir",
+                    str(as_out),
+                ]
+            )
+        )
+        assert as_summary["records_written"] == 1, f"Expected 1 AutoShare record, got {as_summary}"
+        as_db = tmp_path / "autoshare.sqlite"
+        as_manifest = atlas_build.build_sqlite(packages_dir=as_out, output_sqlite=as_db)
+        assert as_manifest["entry_count"] == 1
+
+        # Verify DroidCall converter
+        dc_out = tmp_path / "droidcall"
+        dc_summary = json.loads(
+            run_cli(
+                [
+                    str(REPO_ROOT / "tools" / "converters" / "droidcall_to_jsonl.py"),
+                    "--api-jsonl",
+                    str(REPO_ROOT / "tools" / "converters" / "samples" / "droidcall_sample.jsonl"),
+                    "--output-dir",
+                    str(dc_out),
+                ]
+            )
+        )
+        # 1 ACTION_SET_ALARM + 14 open_settings variants = 15 records
+        assert dc_summary["records_written"] == 15, f"Expected 15 DroidCall records, got {dc_summary}"
+        dc_db = tmp_path / "droidcall.sqlite"
+        dc_manifest = atlas_build.build_sqlite(packages_dir=dc_out, output_sqlite=dc_db)
+        assert dc_manifest["entry_count"] == 15
+
+    print("[PASS] 7. Converters (gkd / url_scheme / autoshare / droidcall) + downstream build verified")
 
 
 def main() -> int:

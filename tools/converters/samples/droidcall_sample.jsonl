@@ -1,0 +1,2 @@
+{"name": "ACTION_SET_ALARM", "description": "Set an alarm with the given parameters.", "arguments": {"EXTRA_HOUR": {"description": "Hour in 24h format.", "type": "int", "required": true}, "EXTRA_MINUTES": {"description": "Minutes.", "type": "int", "required": true}}}
+{"name": "open_settings", "description": "Opens a specific settings screen on the device.", "arguments": {"setting_type": {"description": "Settings screen type.", "type": "str", "required": false, "default": "general"}}}

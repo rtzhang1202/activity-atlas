@@ -1,0 +1,1 @@
+{"id":"MOBILE_DATA_SETTINGS","appname":"Settings","name":"Data Usage","target":"Activity","package":"com.android.settings","class":"com.android.settings.Settings$DataUsageSummaryActivity","extras":[]}
