@@ -18,3 +18,7 @@ Thumbs.db
 .vscode/
 .idea/
 *.tmp
+
+# AtlasCollector build intermediates (release APK is kept)
+collector/out/
+collector/keystore/

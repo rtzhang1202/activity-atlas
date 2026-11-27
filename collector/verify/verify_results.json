@@ -1,0 +1,70 @@
+{
+  "device": "00019157L001724",
+  "steps": {
+    "onboarding": "PASS",
+    "permissions_ready": "PASS",
+    "capsule_settings": {
+      "status": "PASS",
+      "capsule_center": [
+        849,
+        841
+      ],
+      "log": "--------- beginning of main\n11-28 01:45:00.803 26119 26119 I AtlasCollectorSvc: Foreground activity: com.android.settings/.homepage.SettingsHomepageActivity (设置) -> settings:SettingsHomepageActivity"
+    },
+    "capture_form_settings_autofill": "PASS",
+    "save_entry_1": "PASS",
+    "capsule_wechat": {
+      "status": "PASS",
+      "capsule_center": [
+        989,
+        841
+      ],
+      "log": "--------- beginning of main\n11-28 01:45:23.857 26119 26119 I AtlasCollectorSvc: Foreground activity: com.tencent.mm/.ui.LauncherUI (微信) -> mm:LauncherUI"
+    },
+    "capture_form_wechat_autofill": "PASS",
+    "save_entry_2": "PASS",
+    "local_library": "PASS",
+    "export_ui": "PASS",
+    "export_file_audit": {
+      "status": "PASS",
+      "remote_file": "/sdcard/Documents/AtlasCollector/atlas_export_20261128_014545.jsonl",
+      "records": [
+        {
+          "package": "com.tencent.mm",
+          "activity": ".ui.LauncherUI",
+          "component": "com.tencent.mm/.ui.LauncherUI",
+          "app_name": "微信",
+          "label": "微信主页",
+          "description": "微信主界面入口，包含聊天、通讯录、发现与我",
+          "aliases": [
+            "微信",
+            "WeChat",
+            "wx"
+          ],
+          "type": "activity",
+          "source": "user",
+          "collector": "atlas-collector-0.1",
+          "updatedAt": "2026-11-27T17:45:39Z"
+        },
+        {
+          "package": "com.android.settings",
+          "activity": ".homepage.SettingsHomepageActivity",
+          "component": "com.android.settings/.homepage.SettingsHomepageActivity",
+          "app_name": "设置",
+          "label": "系统设置主页",
+          "description": "Android 系统设置主界面，可进入网络、蓝牙、显示与无障碍设置",
+          "aliases": [
+            "设置",
+            "系统设置",
+            "settings"
+          ],
+          "type": "入口",
+          "source": "user",
+          "collector": "atlas-collector-0.1",
+          "updatedAt": "2026-11-27T17:45:20Z"
+        }
+      ]
+    },
+    "permission_revocation": "PASS"
+  }
+}

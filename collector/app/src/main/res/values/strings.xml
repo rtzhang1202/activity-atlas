@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">图谱采集</string>
+    <string name="accessibility_service_label">图谱采集 · 前台活动监听</string>
+    <string name="accessibility_service_description">纯非 ROOT 实时监听前台应用包名与 Activity 类名，用于悬浮胶囊采集活动图谱。不读取页面文本内容，不执行任何系统命令。</string>
+</resources>

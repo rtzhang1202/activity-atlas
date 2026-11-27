@@ -321,7 +321,7 @@ def cmd_search(
         if pkg and ov.get("package") and ov.get("package") != pkg:
             continue
         rec = override_only_to_record(ov)
-        haystack = " ".join([rec["label"], *rec["aliases"], *rec["app_names"], rec["id"]]).lower()
+        haystack = " ".join([rec["label"], rec["description"], *rec["aliases"], *rec["app_names"], rec["id"]]).lower()
         if any(tok in haystack for tok in tokens):
             score = 12.0 + rec["confidence"] * 2.0
             candidates.append((score, rec))

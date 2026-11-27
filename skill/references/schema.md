@@ -63,7 +63,7 @@ Source-of-truth files live at `data/packages/<package>.jsonl` (one compact JSON 
 | `label` | `string` | Yes | Primary concise Chinese/English display label |
 | `aliases` | `string[]` | Yes | Synonyms, colloquial phrases, pinyin, English terms |
 | `category` | `string` | No | Dot-separated taxonomy (e.g. `utility.scanner`, `finance.payment`, `navigation.route`, `system.settings`) |
-| `description` | `string` | No | Concise explanation of landing screen |
+| `description` | `string` | No | Optional concise explanation of the landing screen / page capability (aligned with AtlasCollector `atlas-collector-0.1` export `description` field) |
 | `post_launch_hint` | `string` | No | Optional "After firing:" hint (inspired by GUI-Hopper) |
 | `action_type` | `enum` | Yes | `"activity"` \| `"deeplink"` \| `"intent"` |
 | `intent` | `object` | Yes | `{action, data_uri_template, flags[], extras[], am_command_template}` |
@@ -116,3 +116,16 @@ KeyPilot (`keypilot.labels.v1`) stores `{ "<component>": { "label": "...", "sour
 
 - `am_command_template` MUST NOT contain shell metacharacters (`;`, `&&`, `||`, `|`, backticks, `$(`, newlines). `build/atlas_build.py` rejects any offending record at build time.
 - Never commit personal tokens, phone numbers, account IDs, or private URLs into `data/packages/*.jsonl`.
+
+## 5. AtlasCollector Export Compatibility
+
+The non-root Android companion app **AtlasCollector** (`io.github.rtzhang.atlascollector`, collector id `atlas-collector-0.1`) exports user-captured pages as flat JSONL records aligned with Schema v1.0 (see `docs/EXPORT-FORMAT.md`).
+
+- Use `tools/converters/collector_import.py` to merge exported JSONL files into `data/user_overrides.jsonl` (handling component normalization, `type` → `action_type` mapping, optional `description`, and duplicate merge policies) and rebuild `data/atlas.sqlite`.
+
+## 6. Version History
+
+| Version | Date | Summary |
+| :--- | :--- | :--- |
+| `1.0.1` | `2026-11-28` | Formalized optional `description` field alignment with AtlasCollector (`atlas-collector-0.1`) export contract (`docs/EXPORT-FORMAT.md`) and `tools/converters/collector_import.py` ingestion into `data/user_overrides.jsonl`. Backward-compatible with `schema_version: "1.0"`. |
+| `1.0.0` | `2026-11-20` | Initial ActivityAtlas Schema v1.0 specification (JSONL sharded packages, FTS5 runtime index, KeyPilot bidirectional compatibility, privilege matrix, and shell-injection guard). |
