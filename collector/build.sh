@@ -20,7 +20,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 ROOT="$(cygpath -m "$SCRIPT_DIR" 2>/dev/null || echo "$SCRIPT_DIR")"
 
-SDK="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-C:/Users/25451/AppData/Local/Android/Sdk}}"
+SDK="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-$HOME/AppData/Local/Android/Sdk}}"
 BT="$SDK/build-tools/37.0.0"
 ANDROID_JAR="$SDK/platforms/android-37.0/android.jar"
 
@@ -36,7 +36,7 @@ DEXDUMP="$BT/dexdump.exe"
 D8_JAR="$BT/lib/d8.jar"
 APKSIGNER_JAR="$BT/lib/apksigner.jar"
 
-PY="${PYTHON:-C:/Users/25451/AppData/Local/Programs/Python/Python312/python.exe}"
+PY="${PYTHON:-python3}"
 
 KS="$ROOT/keystore/atlascollector.jks"
 KS_ALIAS="atlascollector"

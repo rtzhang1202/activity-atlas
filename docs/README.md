@@ -51,9 +51,15 @@ flowchart LR
 ActivityAtlas/
 ├── build/
 │   └── atlas_build.py          # JSONL -> 确定性 SQLite + FTS5 构建器
+├── collector/                  # AtlasCollector 零 ROOT Android 悬浮采集器
+│   ├── app/                    # 纯 SDK Java 源码（AccessibilityService + 悬浮胶囊）
+│   ├── build.sh                # 确定性纯 SDK 构建脚本
+│   ├── release/                # 预编译签名 APK 及 SHA-256
+│   └── verify/                 # 真机端到端验证报告与代表性截图
 ├── data/
-│   ├── packages/<pkg>.jsonl    # 按包名分片的 Git 真源（Schema v1.0）
-│   ├── packages_index.json     # 应用名 ↔ 包名总表
+│   ├── SOURCES.md              # 外部数据来源与许可证合规存档
+│   ├── packages/<pkg>.jsonl    # 按包名分片的 Git 真源（Schema v1.0，169 包 / 607 条）
+│   ├── packages_index.json     # 应用名 ↔ 包名总表（221 包）
 │   ├── community_labels.json   # KeyPilot keypilot.labels.v1 种子名单
 │   └── user_overrides.jsonl    # 本机覆盖层（高优先级）
 ├── scripts/
@@ -61,19 +67,24 @@ ActivityAtlas/
 ├── skill/
 │   ├── SKILL.md                # Hermes / Agent Skills 渐进式披露入口
 │   └── references/schema.md    # Schema v1.0 与权限/参数参考文档
-├── tools/converters/           # 外部数据资产转换器（均带 provenance 标注）
+├── tools/converters/           # 外部数据资产转换器与采集导入工具（均带 provenance 标注）
 │   ├── gkd_to_jsonl.py         # [可运行] GKD JSON5 -> JSONL (MIT / SATA 2.0)
 │   ├── url_scheme_to_jsonl.py  # [可运行] URL Scheme MD/JSON -> JSONL (MIT / Apache-2.0)
-│   ├── keypilot_sync.py        # [可运行] KeyPilot 双向同步与 PR 脱敏
-│   ├── autoshare_to_jsonl.py   # [骨架] AutoShare .intent JSON 转换器
-│   ├── droidcall_to_jsonl.py   # [骨架] DroidCall Apache-2.0 转换器
+│   ├── autoshare_to_jsonl.py   # [可运行] AutoShare .intent JSON 转换器
+│   ├── droidcall_to_jsonl.py   # [可运行] DroidCall Apache-2.0 转换器
+│   ├── mobile_actions_to_jsonl.py # [可运行] Google Mobile Actions CC-BY-4.0 转换器
 │   ├── mobileviews_to_jsonl.py # [骨架] MobileViews MIT 转换器
+│   ├── merge_packages.py       # [可运行] 跨源去重合并与包名索引回填
+│   ├── collector_import.py     # [可运行] AtlasCollector 导出 JSONL 导入器
+│   ├── keypilot_sync.py        # [可运行] KeyPilot 双向同步与 PR 脱敏
 │   └── samples/                # 离线转换器测试样例
 ├── tests/
-│   └── test_smoke.py           # 纯标准库端到端构建+查询+转换器冒烟测试
+│   ├── test_smoke.py           # 纯标准库端到端构建+查询+转换器冒烟测试
+│   └── test_collector_import.py # AtlasCollector 导入合并与安全校验测试
 ├── docs/
-│   ├── README.md               # 本项目总览
-│   └── CONTRIBUTING.md         # 社区贡献与 CI 合并流程
+│   ├── README.md               # 本项目架构说明
+│   ├── CONTRIBUTING.md         # 社区贡献与 CI 合并流程
+│   └── EXPORT-FORMAT.md        # AtlasCollector 导出 JSONL 契约规范
 └── research/                   # 01–05 前期调研报告
 ```
 

@@ -1,7 +1,7 @@
 # AtlasCollector 真机端到端验证报告
 
 - **验证时间**：`2026-11-28 01:45` (CST)
-- **测试设备**：Nothing Phone (3) (`A024`, ADB 序列号 `00019157L001724`, Android 17 / API 37, `1260x2800`)
+- **测试设备**：Nothing Phone (3) (`A024`, Android 17 / API 37, `1260x2800`)
 - **安装包**：`collector/release/AtlasCollector.apk`
   - Package: `io.github.rtzhang.atlascollector`
   - Label: `图谱采集` (`versionCode=1`, `versionName=0.1.0`)
@@ -16,16 +16,16 @@
 
 | # | 验证项 | 结果 | 关键证据 |
 | :-: | :--- | :-: | :--- |
-| 1 | 首次启动权限引导页（无障碍 + 悬浮窗均未授） | **PASS** | `01_onboarding.png` — 展示「首次使用 · 权限引导」及「去开启」「去授权」引导按钮 |
-| 2 | 授予悬浮窗 + 无障碍服务后状态实时就绪 | **PASS** | `02_permissions_ready.png` — 卡片切换为「采集权限就绪 / 全部就绪」，胶囊出现 |
+| 1 | 首次启动权限引导页（无障碍 + 悬浮窗均未授） | **PASS** | 展示「首次使用 · 权限引导」及「去开启」「去授权」引导按钮（实测通过，冗余截图已裁剪） |
+| 2 | 授予悬浮窗 + 无障碍服务后状态实时就绪 | **PASS** | 卡片切换为「采集权限就绪 / 全部就绪」，胶囊出现（实测通过，冗余截图已裁剪） |
 | 3 | 打开系统设置，悬浮胶囊实时识别并显示短名 | **PASS** | `03_capsule_settings.png` — `logcat` 记录 `com.android.settings/.homepage.SettingsHomepageActivity (设置) -> settings:SettingsHomepageActivity`，胶囊贴边显示 `settings:SettingsHomepageAct...`（在 Android 12+ `HIDE_NON_SYSTEM_OVERLAY_WINDOWS` 设置页仍稳定可见） |
 | 4 | 点击悬浮胶囊弹出采集表单，验证自动填报与只读复制 | **PASS** | `04_capture_sheet_settings.png` — 自动填报 `所属应用=设置`、`包名=com.android.settings`、`Activity 完整组件=com.android.settings/.homepage.SettingsHomepageActivity` |
-| 5 | 填写条目 #1（含功能名、描述、别名、下拉选择 `入口`）并保存 | **PASS** | `04c_capture_sheet_settings_filled.png`、`05_saved_flash_settings.png` — 弹出 Toast「已保存：系统设置主页」且悬浮胶囊绿色短闪「已保存 · 系统设置主页 ✓」 |
-| 6 | 切换至微信，验证悬浮胶囊实时跳变 | **PASS** | `06_capsule_wechat.png` — `logcat` 记录 `com.tencent.mm/.ui.LauncherUI (微信) -> mm:LauncherUI`，胶囊实时跳变为 `mm:LauncherUI` |
-| 7 | 点击微信页悬浮胶囊并保存条目 #2 | **PASS** | `07_capture_sheet_wechat.png`、`07b_capture_sheet_wechat_filled.png` — 自动填报 `微信 / com.tencent.mm / com.tencent.mm/.ui.LauncherUI`，填写功能名/描述/别名并保存 |
+| 5 | 填写条目 #1（含功能名、描述、别名、下拉选择 `入口`）并保存 | **PASS** | 弹出 Toast「已保存：系统设置主页」且悬浮胶囊绿色短闪「已保存 · 系统设置主页」（实测中间截图已裁剪，仓库保留 4 张代表性截图） |
+| 6 | 切换至微信，验证悬浮胶囊实时跳变 | **PASS** | `logcat` 记录 `com.tencent.mm/.ui.LauncherUI (微信) -> mm:LauncherUI`，胶囊实时跳变为 `mm:LauncherUI`（实测通过，冗余截图已裁剪） |
+| 7 | 点击微信页悬浮胶囊并保存条目 #2 | **PASS** | 自动填报 `微信 / com.tencent.mm / com.tencent.mm/.ui.LauncherUI`，填写功能名/描述/别名并保存（实测通过，冗余截图已裁剪） |
 | 8 | 本地采集库列表页展示（计数、搜索栏、时间戳、编辑/单条导出/删除） | **PASS** | `08_library_2_entries.png` — 显示 `2 条 · 2 个应用`，完整呈现两条记录的类型标签、时间戳、组件名、描述与别名 |
 | 9 | 全量导出 JSONL 到 `Documents/AtlasCollector/` 并 `adb pull` 验内容 | **PASS** | `09_export_result.png`、`pulled_export.jsonl` — 文件保存至 `/sdcard/Documents/AtlasCollector/atlas_export_20261128_014545.jsonl`，含全部 10+ 契约字段且 `source="user"`、`collector="atlas-collector-0.1"`，提供「分享（微信/邮件）」按钮 |
-| 10 | 撤销悬浮窗权限，胶囊自动消失并弹出提示 | **PASS** | `10_overlay_revoked.png` — `dumpsys window` 确认悬浮窗已被移除，弹出 Toast「悬浮窗权限已撤销，采集胶囊已自动隐藏」，主界面顶部显示红色恢复提醒卡片 |
+| 10 | 撤销悬浮窗权限，胶囊自动消失并弹出提示 | **PASS** | `dumpsys window` 确认悬浮窗已被移除，弹出 Toast「悬浮窗权限已撤销，采集胶囊已自动隐藏」，主界面顶部显示红色恢复提醒卡片（实测通过，冗余截图已裁剪） |
 | 11 | `collector_import.py` 合并入 `data/user_overrides.jsonl` 并重建索引 | **PASS** | `processed=2, added=2, total_overrides=3, rebuilt_index=true`，`atlas_query.py get` 成功命中并展示 `description`，`tests/test_smoke.py`（7/7）与 `tests/test_collector_import.py`（2/2）全通过 |
 
 ---

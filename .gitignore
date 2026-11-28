@@ -5,6 +5,11 @@ data/atlas.sqlite-wal
 data/atlas.sqlite-shm
 data/manifest.json
 
+# Release staging and build outputs
+dist/
+out/
+*.sqlite.gz
+
 # Python caches
 __pycache__/
 *.py[cod]
@@ -19,6 +24,9 @@ Thumbs.db
 .idea/
 *.tmp
 
-# AtlasCollector build intermediates (release APK is kept)
+# Android keystores and AtlasCollector build intermediates (signed release APK is kept)
+*.jks
+*.keystore
 collector/out/
 collector/keystore/
+collector/verify/*.xml

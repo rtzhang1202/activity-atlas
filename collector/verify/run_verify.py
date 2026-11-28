@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """
-End-to-end real-device verification harness for AtlasCollector on adb device 00019157L001724.
+End-to-end real-device verification harness for AtlasCollector via ADB.
+
+Set ADB_SERIAL environment variable to target a specific connected device.
 
 Iron rules respected:
 - ZERO `pm disable`
@@ -15,6 +17,7 @@ from __future__ import annotations
 
 import base64
 import json
+import os
 import re
 import subprocess
 import sys
@@ -22,7 +25,7 @@ import time
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-DEVICE = "00019157L001724"
+DEVICE = os.environ.get("ADB_SERIAL", "")
 PKG = "io.github.rtzhang.atlascollector"
 SVC_COMPONENT = f"{PKG}/{PKG}.service.AtlasAccessibilityService"
 VERIFY_DIR = Path(__file__).resolve().parent
@@ -30,7 +33,7 @@ REPO_ROOT = VERIFY_DIR.parent.parent
 
 
 def adb(*args: str, check: bool = True) -> str:
-    cmd = ["adb", "-s", DEVICE, *args]
+    cmd = ["adb", *(["-s", DEVICE] if DEVICE else []), *args]
     res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if check and res.returncode != 0:
         raise RuntimeError(f"Command failed ({res.returncode}): {' '.join(cmd)}\n{res.stderr}")
